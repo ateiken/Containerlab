@@ -1,6 +1,334 @@
 {
-  "freeTextAnnotations": [],
-  "freeShapeAnnotations": [],
+  "freeTextAnnotations": [
+    {
+      "id": "freeText_1791399934653",
+      "text": "10.0.1.0/30",
+      "position": {
+        "x": 423.2647721311064,
+        "y": 300.4320809548937
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791399971246",
+      "text": "10.0.1.4/30",
+      "position": {
+        "x": 389.5791838720396,
+        "y": 385.2233692748697
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791408205191",
+      "text": "10.0.1.8/30",
+      "position": {
+        "x": 364.4860942536406,
+        "y": 260.8159544972286
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791832513274",
+      "text": "10.0.1.12/30",
+      "position": {
+        "x": 369.5791838720396,
+        "y": 137
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791836417819",
+      "text": "10.0.10.0/24",
+      "position": {
+        "x": 519.189885498019,
+        "y": 491.4980438398931
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791836431479",
+      "text": "10.0.11.0/24",
+      "position": {
+        "x": 469.7292208528718,
+        "y": -23.101000374469365
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791832513274-1",
+      "text": "10.0.1.16/30",
+      "position": {
+        "x": 242.78318219024737,
+        "y": 310.9113457479532
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791836431479-1",
+      "text": "10.0.12.0/24",
+      "position": {
+        "x": 71.90835848901291,
+        "y": 317.9465045715518
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1794948682872",
+      "text": "as6500",
+      "position": {
+        "x": 281.8069403886383,
+        "y": 567.8336158195731
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1794948692593",
+      "text": "as6501",
+      "position": {
+        "x": 208.78318219024737,
+        "y": 66.72893583187137
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1791832513274-2",
+      "text": "10.0.1.24/30",
+      "position": {
+        "x": 384.4860942536406,
+        "y": 68.5
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791832513274-2-1",
+      "text": "10.0.1.20/30",
+      "position": {
+        "x": 440.9850499215334,
+        "y": 412.72924670180834
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791832513274-2-2",
+      "text": "10.0.1.28/30",
+      "position": {
+        "x": 241.80694038863828,
+        "y": 160
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1797882582295",
+      "text": "SR IGP (OSPF)",
+      "position": {
+        "x": 188.30694038863828,
+        "y": 43
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1797882582295-1",
+      "text": "LDP",
+      "position": {
+        "x": 291.7073850852582,
+        "y": 545.9367240858378
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1797882582295-2",
+      "text": "RR",
+      "position": {
+        "x": 148.30694038863828,
+        "y": 143
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1797882582295-2-1",
+      "text": "RR",
+      "position": {
+        "x": 140,
+        "y": 283.8159544972286
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1797882582295-2-2",
+      "text": "BGP-LU",
+      "position": {
+        "x": 384.4860942536406,
+        "y": 226.81595449722857
+      },
+      "fontSize": 14,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    }
+  ],
+  "freeShapeAnnotations": [
+    {
+      "id": "freeShape_1794947092623",
+      "shapeType": "circle",
+      "position": {
+        "x": 113.20738508525818,
+        "y": 250.68869201003542
+      },
+      "width": 397,
+      "height": 397,
+      "fillColor": "#7f7f7f",
+      "fillOpacity": 0,
+      "borderColor": "#bbbebf",
+      "borderWidth": 1,
+      "borderStyle": "dashed",
+      "rotation": 0,
+      "zIndex": -1
+    },
+    {
+      "id": "freeShape_1794947092623-1",
+      "shapeType": "circle",
+      "position": {
+        "x": 20.80694038863828,
+        "y": -62.77106416812863
+      },
+      "width": 575.8985507246377,
+      "height": 316,
+      "fillColor": "#7f7f7f",
+      "fillOpacity": 0,
+      "borderColor": "#bbbebf",
+      "borderWidth": 1,
+      "borderStyle": "dashed",
+      "rotation": 360,
+      "zIndex": -2
+    }
+  ],
   "trafficRateAnnotations": [],
   "scriptButtonAnnotations": [],
   "groupStyleAnnotations": [],
@@ -10,72 +338,94 @@
       "id": "arista-sw01",
       "position": {
         "x": 340,
-        "y": 420
+        "y": 320
       }
     },
     {
       "id": "arista-sw02",
       "position": {
-        "x": 380,
-        "y": 580
-      }
-    },
-    {
-      "id": "arista-sw03",
-      "position": {
-        "x": 360,
-        "y": 280
-      }
-    },
-    {
-      "id": "arista-sw04",
-      "position": {
-        "x": 400,
-        "y": 120
-      }
-    },
-    {
-      "id": "arista-sw05",
-      "position": {
-        "x": 140,
-        "y": 400
+        "x": 480,
+        "y": 420
       }
     },
     {
       "id": "frr-sw01",
       "position": {
-        "x": 660,
-        "y": 440
+        "x": 520,
+        "y": 300
+      }
+    },
+    {
+      "id": "arista-sw03",
+      "position": {
+        "x": 340,
+        "y": 160
+      }
+    },
+    {
+      "id": "arista-sw04",
+      "position": {
+        "x": 420,
+        "y": 20
       }
     },
     {
       "id": "client1",
       "position": {
-        "x": 480,
-        "y": -40
+        "x": 540,
+        "y": -60
       },
-      "icon": "client"
+      "icon": "client",
+      "interfacePattern": "eth{n}"
     },
     {
       "id": "client2",
       "position": {
-        "x": 460,
-        "y": 720
+        "x": 600,
+        "y": 480
       },
-      "icon": "client"
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    },
+    {
+      "id": "arista-sw05",
+      "position": {
+        "x": 140,
+        "y": 320
+      }
     },
     {
       "id": "client3",
       "position": {
-        "x": -60,
-        "y": 400
+        "x": 0,
+        "y": 320
       },
-      "icon": "client"
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    },
+    {
+      "id": "arista-sw08",
+      "position": {
+        "x": 140,
+        "y": 180
+      }
+    },
+    {
+      "id": "arista-sw07",
+      "position": {
+        "x": 378.23948685141886,
+        "y": 414.0699058297227
+      }
+    },
+    {
+      "id": "arista-sw06",
+      "position": {
+        "x": 335.8069403886383,
+        "y": 60
+      }
     }
   ],
   "edgeAnnotations": [],
   "aliasEndpointAnnotations": [],
-  "viewerSettings": {
-    "nodeStyle": "boxed"
-  }
+  "viewerSettings": {}
 }

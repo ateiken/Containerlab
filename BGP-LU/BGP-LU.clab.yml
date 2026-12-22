@@ -32,6 +32,18 @@ topology:
       image: ceos:4.36.2F
       mgmt-ipv4: 172.20.20.15
       startup-config: ../configs/arista-sw05.cfg
+    arista-sw06:
+      kind: arista_ceos
+      image: ceos:4.36.2F
+      mgmt-ipv4: 172.20.20.16
+    arista-sw07:
+      kind: arista_ceos
+      image: ceos:4.36.2F
+      mgmt-ipv4: 172.20.20.17
+    arista-sw08:
+      kind: arista_ceos
+      image: ceos:4.36.2F
+      mgmt-ipv4: 172.20.20.18
     frr-sw01:
       kind: linux
       image: quay.io/frrouting/frr:10.3.1
@@ -59,10 +71,13 @@ topology:
 
   links:
     - endpoints: [ "arista-sw01:eth1", "frr-sw01:eth1" ]
-    - endpoints: [ "arista-sw01:eth2", "arista-sw02:eth1" ]
     - endpoints: [ "arista-sw01:eth3", "arista-sw03:eth1" ]
-    - endpoints: [ "arista-sw04:eth1", "arista-sw03:eth2" ]
     - endpoints: [ "client1:eth1", "arista-sw04:eth2" ]
     - endpoints: [ "client2:eth1", "arista-sw02:eth2" ]
     - endpoints: [ "arista-sw05:eth1", "arista-sw01:eth4" ]
     - endpoints: [ "client3:eth1", "arista-sw05:eth2" ]
+    - endpoints: [ "arista-sw03:eth2", "arista-sw06:eth1" ]
+    - endpoints: [ "arista-sw06:eth2", "arista-sw04:eth1" ]
+    - endpoints: [ "arista-sw01:eth2", "arista-sw07:eth1" ]
+    - endpoints: [ "arista-sw07:eth2", "arista-sw02:eth1" ]
+    - endpoints: [ "arista-sw08:eth1", "arista-sw03:eth3" ]

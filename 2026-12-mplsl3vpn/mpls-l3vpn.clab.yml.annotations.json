@@ -1,0 +1,228 @@
+{
+  "freeTextAnnotations": [
+    {
+      "id": "freeText_1791399934653",
+      "text": "10.0.1.0/30",
+      "position": {
+        "x": 429.7292208528718,
+        "y": 310.9113457479532
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791399971246",
+      "text": "10.0.1.4/30",
+      "position": {
+        "x": 404.4860942536406,
+        "y": 388.90596888649776
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791408205191",
+      "text": "10.0.1.8/30",
+      "position": {
+        "x": 360,
+        "y": 256.7689389404774
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791832513274",
+      "text": "10.0.1.12/30",
+      "position": {
+        "x": 404.4860942536406,
+        "y": 115.41591703066071
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791836417819",
+      "text": "10.0.10.0/24",
+      "position": {
+        "x": 540,
+        "y": 480
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791836431479",
+      "text": "10.0.11.0/24",
+      "position": {
+        "x": 469.7292208528718,
+        "y": -23.101000374469365
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791832513274-1",
+      "text": "10.0.1.16/30",
+      "position": {
+        "x": 246.83019774699852,
+        "y": 310.9113457479532
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    },
+    {
+      "id": "freeText_1791836431479-1",
+      "text": "10.0.12.0/24",
+      "position": {
+        "x": 71.90835848901291,
+        "y": 317.9465045715518
+      },
+      "fontSize": 4,
+      "fontColor": "#bbbebf",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial",
+      "width": 40,
+      "height": 23
+    }
+  ],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "scriptButtonAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "arista-sw01",
+      "position": {
+        "x": 340,
+        "y": 320
+      }
+    },
+    {
+      "id": "arista-sw02",
+      "position": {
+        "x": 480,
+        "y": 420
+      }
+    },
+    {
+      "id": "frr-sw01",
+      "position": {
+        "x": 520,
+        "y": 300
+      }
+    },
+    {
+      "id": "arista-sw03",
+      "position": {
+        "x": 340,
+        "y": 160
+      }
+    },
+    {
+      "id": "arista-sw04",
+      "position": {
+        "x": 420,
+        "y": 20
+      }
+    },
+    {
+      "id": "client1",
+      "position": {
+        "x": 540,
+        "y": -60
+      },
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    },
+    {
+      "id": "client2",
+      "position": {
+        "x": 600,
+        "y": 480
+      },
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    },
+    {
+      "id": "arista-sw05",
+      "position": {
+        "x": 140,
+        "y": 320
+      }
+    },
+    {
+      "id": "client3",
+      "position": {
+        "x": 0,
+        "y": 320
+      },
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    },
+    {
+      "id": "client4",
+      "position": {
+        "x": 500,
+        "y": 540
+      },
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}
